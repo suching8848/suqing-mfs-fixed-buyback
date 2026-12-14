@@ -1,10 +1,21 @@
 # 蘇清的枪械商店固定收购模组 / SuQing’s MFS Fixed Buyback Mod
 
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3832223597 · 1.1.2+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3832223597) · [SHA-256](publishing/42.23.0-3832223597.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。同步 MFS 商店界面兼容。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+---
+
 ## 42.22.2 离线适配候选
 
 `1.1.1-rc.1` 支持 B42.21–42.22 单人。继续使用当前 MFS 的交易接口、原商店余额和既有结算规则。游戏内待验。
 
-中文 | [English](README.en.md)
 
 ![蘇清的枪械商店固定收购封面](publishing/preview.png)
 

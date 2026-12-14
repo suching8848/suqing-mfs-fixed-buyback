@@ -1,0 +1,59 @@
+{
+  "SuQingMFSFixedBuyback_4221": {
+    "folder": "mod/SuQingMFSFixedBuyback_4221/42.23",
+    "files": {
+      "icon.png": {
+        "sha256": "6cd50c294b74340ba93e144879a1d528112c80da0f133206dadb41bef03a2abf",
+        "bytes": 92625
+      },
+      "mod.info": {
+        "sha256": "710d25d1c3fde0bdc4169d4540e4f552fada7bd62fddbf262e9f9a9c53405336",
+        "bytes": 740
+      },
+      "poster.png": {
+        "sha256": "962939535035cd57a33386f2518e6471ceca94c348823989f941d5d0df9a3382",
+        "bytes": 2859659
+      },
+      "media/sandbox-options.txt": {
+        "sha256": "024aae1a954996d8ec6e11acaf215a1c2fcf7edf78177b7ae8e3a5bcd393b867",
+        "bytes": 1040
+      },
+      "media/lua/client/SFB_UI.lua": {
+        "sha256": "1ea3b35de858713b91de70736ecc64c38f66bedfb0359191b9e8936d5539750f",
+        "bytes": 30401
+      },
+      "media/lua/server/SFB_Server.lua": {
+        "sha256": "98ab9a1bc55dda89a6dca171bb9640cf2f132f5b862072c1ec2100d103f5a256",
+        "bytes": 3114
+      },
+      "media/lua/shared/SFB_Bootstrap.lua": {
+        "sha256": "1ae6f81d77b282058483ea9d4264beec3d55c722770af3ced202966727d59c1d",
+        "bytes": 387
+      },
+      "media/lua/shared/SuQingMFSFixedBuyback/Catalog.lua": {
+        "sha256": "53df0b7a972d5a444d7ce566abecd550cf3fa366bbf4b4b322ac23158934393f",
+        "bytes": 14911
+      },
+      "media/lua/shared/SuQingMFSFixedBuyback/Core.lua": {
+        "sha256": "f6b57d772bc345816bdef1106702909ca318f99dda066de824f511114f0361be",
+        "bytes": 16875
+      },
+      "media/lua/shared/Translate/CN/Sandbox.json": {
+        "sha256": "5197ff44fb064d6d94e0a79e655d0e3798848c2a7a5dc3b41800096a12ef109c",
+        "bytes": 832
+      },
+      "media/lua/shared/Translate/CN/UI.json": {
+        "sha256": "06841e8c02650025cf6cdeb2ab78408197a741a7aea34c7dd8795a3436368534",
+        "bytes": 1799
+      },
+      "media/lua/shared/Translate/EN/Sandbox.json": {
+        "sha256": "36a2937a103d75391c72d943e43db2d732217792fb2aa6e2b65eb953d924953a",
+        "bytes": 836
+      },
+      "media/lua/shared/Translate/EN/UI.json": {
+        "sha256": "ab41ae6f4806fae54f85a41af7d092430875186bcc169cbf3a1affb8e26d80c7",
+        "bytes": 1749
+      }
+    }
+  }
+}

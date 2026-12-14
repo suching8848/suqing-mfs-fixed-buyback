@@ -1,5 +1,17 @@
 # SuQing’s MFS Fixed Buyback Mod / 蘇清的枪械商店固定收购模组
 
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3832223597 · 1.1.2+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3832223597) · [SHA-256](publishing/42.23.0-3832223597.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Updates MFS store compatibility.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 ## 42.22.2 offline compatibility candidate
 
 `1.1.1-rc.1` targets B42.21–42.22 single-player. It uses the installed MFS trade API and retains the original store balance and settlement rules. In-game testing is pending.
